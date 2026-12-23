@@ -1,4 +1,4 @@
-package PlainOldJavaObject;
+package letcode.PlainOldJavaObject.Easy;
 
 import java.util.ArrayList;
 import java.util.List;

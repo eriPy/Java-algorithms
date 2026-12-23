@@ -1,5 +1,4 @@
-package PlainOldJavaObject;
-
+package letcode.PlainOldJavaObject.Easy;
 /*
 Merge Two Sorted List problem
 You are given the heads of two sorted linked lists. Merge them into one sorted list by splicing together the existing nodes, and 

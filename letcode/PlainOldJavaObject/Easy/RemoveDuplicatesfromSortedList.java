@@ -1,4 +1,4 @@
-package PlainOldJavaObject;
+package letcode.PlainOldJavaObject.Easy;
 
 /*
 Given the head of a sorted linked list, delete all duplicates so each element appears only once. 

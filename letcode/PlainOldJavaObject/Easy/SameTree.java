@@ -1,5 +1,4 @@
-package PlainOldJavaObject;
-
+package letcode.PlainOldJavaObject.Easy;
 /*
 Same Tree problem
 Given the roots of two binary trees, determine if they are structurally identical and their nodes have the same values.

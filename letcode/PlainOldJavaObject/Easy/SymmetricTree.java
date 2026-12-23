@@ -1,4 +1,4 @@
-package PlainOldJavaObject;
+package letcode.PlainOldJavaObject.Easy;
 
 /*
 Symmetric Tree problem

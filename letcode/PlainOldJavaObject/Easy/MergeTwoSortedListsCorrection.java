@@ -1,4 +1,4 @@
-import PlainOldJavaObject.ListNode;
+package letcode.PlainOldJavaObject.Easy;
 
 /*
 Merge Two Sorted List problem

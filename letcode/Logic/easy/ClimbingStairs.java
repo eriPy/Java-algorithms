@@ -7,7 +7,7 @@ Time Complexity O(n)
 Space Complexity O(1)
 */
 
-class Solution {
+class ClimbingStairs {
     public int climbStairs(int n) {
         int total = 0;
         int turn = 1;
