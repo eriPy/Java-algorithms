@@ -1,4 +1,3 @@
-```markdown
 <p align="center">
     <strong>English</strong>
     <a href="README.es.md">Español</a>
